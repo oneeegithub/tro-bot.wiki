@@ -1,9 +1,9 @@
 ## List of Commands:
-tro help
-tro youtube
-tro twitch
-tro links
-tro devmode
+# tro help
+# tro youtube
+# tro twitch
+# tro links
+# tro devmode
 
 
 ## Admin Commands:
