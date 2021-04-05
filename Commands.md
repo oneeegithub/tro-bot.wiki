@@ -1,4 +1,4 @@
-List of Commands:
+### List of Commands:
 tro help
 tro youtube
 tro twitch
@@ -6,7 +6,7 @@ tro links
 tro devmode
 
 
-Admin Commands:
+## Admin Commands:
 tro clear
 tro clear [number]
 
