@@ -1,4 +1,4 @@
-### List of Commands:
+## List of Commands:
 tro help
 tro youtube
 tro twitch
